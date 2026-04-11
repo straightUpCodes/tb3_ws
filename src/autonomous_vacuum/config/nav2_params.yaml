@@ -142,7 +142,7 @@ controller_server:
       vx_samples: 20
       vy_samples: 0
       vtheta_samples: 60 # Increased from 40 to give DWB more angular trajectory options around obstacles
-      sim_time: 1.5 # Decreased from 2.0 for more reactive local planning in tight house spaces
+      sim_time: 1.6 # Decreased from 2.0 for more reactive local planning in tight house spaces, espcially when turning into the house from outside
       linear_granularity: 0.05
       angular_granularity: 0.025
       transform_tolerance: 0.2
@@ -160,7 +160,7 @@ controller_server:
           "PathDist",
           "GoalDist",
         ]
-      BaseObstacle.scale: 0.05 # Increased from 0.02 so obstacle proximity meaningfully influences trajectory selection
+      BaseObstacle.scale: 0.0375 # Increased from 0.02 so obstacle proximity meaningfully influences trajectory selection instead of slamming into obstacles
       PathAlign.scale: 32.0
       PathAlign.forward_point_distance: 0.4 # Increased from 0.1 to detect upcoming path curves earlier and initiate turns around obstacles sooner
       GoalAlign.scale: 24.0

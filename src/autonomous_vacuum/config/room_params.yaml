@@ -13,7 +13,7 @@ ros__parameters:
       navigation_goal: [-6.0, 3.0, 0.0, 1.0]
     - name: "kitchen"
       boundary_points:
-        [[-0.155, -0.035], [-0.155, 5.155], [-4.955, 5.155], [-4.955, -0.035]]
+        [[-0.155, -0.035], [-0.155, 5.065], [-4.955, 5.065], [-4.955, -0.035]]
       navigation_goal: [-2.5, 1.0, 0.0, 1.0]
     - name: "hallway"
       boundary_points:
