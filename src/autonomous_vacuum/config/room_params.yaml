@@ -1,0 +1,33 @@
+ros__parameters:
+  robot_size:
+    width: 0.325
+    length: 0.281
+  rooms:
+    - name: "bedroom"
+      boundary_points:
+        [[-5.155, -3.835], [-5.155, 0.765], [-7.255, 0.765], [-7.255, -3.835]]
+      navigation_goal: [-6.0, -0.5, 0.0, 1.0]
+    - name: "family_room"
+      boundary_points:
+        [[-5.205, 1.065], [-5.205, 5.015], [-7.255, 5.015], [-7.255, 1.065]]
+      navigation_goal: [-6.0, 3.0, 0.0, 1.0]
+    - name: "kitchen"
+      boundary_points:
+        [[-0.155, -0.035], [-0.155, 5.155], [-4.955, 5.155], [-4.955, -0.035]]
+      navigation_goal: [-2.5, 1.0, 0.0, 1.0]
+    - name: "hallway"
+      boundary_points:
+        [[2.195, 0.015], [2.195, 0.815], [-0.105, 0.815], [-0.105, 0.015]]
+      navigation_goal: [1.0, 0.5, 0.0, 1.0]
+    - name: "mini_room"
+      boundary_points:
+        [[2.095, 1.115], [2.095, 5.165], [0.045, 5.165], [0.045, 1.115]]
+      navigation_goal: [1.0, 4.0, 0.0, 1.0]
+    - name: "living_room"
+      boundary_points:
+        [[7.295, 0.065], [7.295, 5.165], [2.395, 5.165], [2.395, 0.065]]
+      navigation_goal: [4.5, 1.0, 0.0, 1.0]
+    - name: "office"
+      boundary_points:
+        [[7.345, -4.935], [7.345, -0.135], [5.045, -0.135], [5.045, -4.935]]
+      navigation_goal: [6.3, -1.0, 0.0, 1.0]
