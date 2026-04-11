@@ -160,7 +160,7 @@ controller_server:
           "PathDist",
           "GoalDist",
         ]
-      BaseObstacle.scale: 0.0375 # Increased from 0.02 so obstacle proximity meaningfully influences trajectory selection instead of slamming into obstacles
+      BaseObstacle.scale: 0.04 # Increased from 0.02 so obstacle proximity meaningfully influences trajectory selection instead of slamming into obstacles
       PathAlign.scale: 32.0
       PathAlign.forward_point_distance: 0.4 # Increased from 0.1 to detect upcoming path curves earlier and initiate turns around obstacles sooner
       GoalAlign.scale: 24.0

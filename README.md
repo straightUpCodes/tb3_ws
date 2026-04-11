@@ -48,20 +48,13 @@ echo "export GAZEBO_MODEL_PATH=/opt/ros/humble/share/turtlebot3_gazebo/models" >
 source ~/.bashrc
 ```
 
-### 3. Clone this repository
-
-```bash
-git clone <repo-url> ~/mobile_robotics/tb3_ws
-cd ~/mobile_robotics/tb3_ws
-```
-
-### 4. Initialise the evaluator submodule
+### 3. Initialise the evaluator submodule
 
 ```bash
 git submodule update --init --recursive
 ```
 
-### 5. Build the workspace
+### 4. Build the workspace
 
 ```bash
 colcon build --symlink-install
@@ -102,7 +95,6 @@ ros2 run autonomous_vacuum clean_room <room_name>
 The robot navigates the room in a boustrophedon (lawnmower) pattern — parallel lanes, alternating direction each pass, automatically aligned to the longer room axis to minimise turns. Waypoints that overlap with obstacles are skipped; any missed waypoint is retried once before being abandoned.
 
 The evaluator is notified automatically at the start and end of cleaning so coverage metrics are recorded.
-
 
 Example:
 
